@@ -1,0 +1,8 @@
+
+pip install -r requirements.txt
+
+
+python train_model.py
+
+
+python api_server.py
